@@ -42,39 +42,17 @@ currently:
 
 <div align="center">
 
-<!-- Replace these with her actual technologies -->
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,vscode&theme=light" />
 
 </div>
 
-## 🌸 Projects I'm working on
-
-| Project | Description |
-|---|---|
-| [Project One](#) | A little project made with love |
-| [Project Two](#) | Learning something new |
-| [Project Three](#) | Turning an idea into reality |
-
-
----
-
-## 🦋 A little reminder
-
-<div align="center">
-
-### You are growing, even on the days you cannot see it. 🌱
-
-
-</div>
 
 ---
 
 <div align="center">
 
-🌷 *Thanks for your visit* 🌷
-
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/maissemslimani-stack">
   <img src="https://img.shields.io/badge/Find%20me%20on-GitHub-D98CB3?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
