@@ -4,20 +4,6 @@
 
 <br>
 
-### 🌷 Welcome to my GitHub 🌷
-
-*ੈ✩‧₊˚ A little bit of creativity, a little bit of code, and a whole lot of dreams.*
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=21&duration=3000&pause=1000&color=DB8EB8&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Maysam+%F0%9F%8C%B8;A+dreamer+with+a+keyboard+%E2%9C%A8;Learning+something+new+every+day+%F0%9F%92%97;Turning+coffee+into+code+%E2%98%95;Making+the+world+a+little+cuter+%F0%9F%A6%8B" />
-
-<br>
-
-<img src="https://img.shields.io/badge/✨-Dreamer-FFE4F0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🌷-Creative%20Soul-FADADD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/💗-Forever%20Learning-E6D5F7?style=for-the-badge" />
-
-<br><br>
-
 <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180" />
 
 </div>
